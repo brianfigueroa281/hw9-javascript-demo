@@ -4,11 +4,13 @@ COMP 484
 
 ## Live Site (GitHub Pages)
 
-(https://brianfigueroa281.github.io/hw9-javascript-demo/)
+[https://brianfigueroa281.github.io/hw9-javascript-demo/](https://brianfigueroa281.github.io/hw9-javascript-demo/)
+
+**Repository:** [https://github.com/brianfigueroa281/hw9-javascript-demo](https://github.com/brianfigueroa281/hw9-javascript-demo)
 
 ## Screenshot
 
-!(screenshot.png)
+![Screenshot of the finished JavaScript Mini Demo page](screenshot.png)
 
 Path: `screenshot.png`
 
@@ -40,8 +42,7 @@ Added light CSS styling (`style.css`) so each section displays as a separate car
 
 ## Reflection
 
-<!-- Edit this so it's in your own words -->
-The easiest part was the math section, because multiplying and adding values and formatting them with `toFixed(2)` was straightforward. The hardest part was the number conversion section, since doing every value without arrays or loops meant writing a lot of repeated code and keeping the variable names organized. I learned that the `Date` object's `getMonth()` starts counting at 0, so I had to add 1, and that `padStart()` is an easy way to keep the month and day at two digits. I learned that `Number()` returns `NaN` when a string can't be converted, and that `Number.isNaN()` and `Number.isInteger()` are reliable ways to check the result. Finally, I learned that `getElementById()` with `textContent` or `innerHTML` lets JavaScript put results directly on the page instead of only in the console.
+The easiest parts were the date display and the number conversions, because once I knew which methods to use, each step was simple and the output was easy to check on the page. The hardest part was the math section, since I had to plan the price calculator, keep the tax and shipping logic straight, and make sure every dollar amount showed two decimals with `toFixed(2)`. I learned that the `Date` object's `getMonth()` starts at 0, so I had to add 1, and that `padStart()` keeps the month and day at two digits. I learned that `Number()` turns a word like "hello" into `NaN`, and that `Number.isNaN()` and `Number.isInteger()` let me check the result before deciding what message to show. I also learned that `getElementById()` with `textContent` or `innerHTML` puts results right on the page, which is much more useful than only logging them to the console.
 
 ## Sources
 
